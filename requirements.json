@@ -1,0 +1,48 @@
+{
+  "project_name": "نظام إدارة مخازن تجارية (تسجيل، تتبع، تصريف)",
+  "project_type": "inventory_management",
+  "color_palette": "gray-700 and blue-500",
+  "modules": [
+    "products",
+    "suppliers",
+    "warehouses"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_products",
+    "list_suppliers",
+    "list_warehouses",
+    "product_details",
+    "supplier_details",
+    "warehouse_details"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_products",
+      "list_suppliers",
+      "list_warehouses",
+      "product_details",
+      "supplier_details",
+      "warehouse_details"
+    ],
+    "admin": [
+      "index",
+      "list_products",
+      "list_suppliers",
+      "list_warehouses",
+      "product_details",
+      "supplier_details",
+      "warehouse_details",
+      "register",
+      "login"
+    ]
+  }
+}
